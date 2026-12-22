@@ -1,0 +1,6 @@
+vm-check
+vm-check.exe
+vm-check-*.txt
+vm-check-*.json
+*.exe
+*.out
