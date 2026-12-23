@@ -107,3 +107,9 @@ kiln-vm-check/
 ├── README.md              # 英文主文档（默认）
 └── README.zh-CN.md        # 简体中文文档
 ```
+
+---
+
+## 许可证
+
+本项目采用 [Apache License 2.0](LICENSE) 许可证。

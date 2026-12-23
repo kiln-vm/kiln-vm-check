@@ -107,3 +107,9 @@ kiln-vm-check/
 ├── README.md              # English documentation (default)
 └── README.zh-CN.md        # Simplified Chinese documentation
 ```
+
+---
+
+## License
+
+Licensed under the [Apache License, Version 2.0](LICENSE).
