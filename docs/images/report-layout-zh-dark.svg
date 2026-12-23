@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 709" width="1280" height="709" role="img" aria-label="报告布局示意图（模板，非实际输出）">
+<title>报告布局示意图（模板，非实际输出）</title>
+<defs>
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace; }
+    .t-text { fill: #f0f6fc; }
+    .t-muted { fill: #9198a1; }
+    .t-subtle { fill: #6e7681; }
+    
+  </style>
+<linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#151b23"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#3d444d"/></pattern>
+</defs>
+<rect x="0" y="0" width="1280" height="709" rx="16" fill="url(#bg-grad)" stroke="none" stroke-width="1"/>
+<rect x="0.5" y="0.5" width="1279" height="708" rx="16" fill="none" stroke="#3d444d" stroke-width="1"/>
+<text x="36" y="48" class="sans t-text" font-size="20" font-weight="700" text-anchor="start" xml:space="preserve">报告布局</text><text x="36" y="70" class="sans t-muted" font-size="12.5" font-weight="400" text-anchor="start" xml:space="preserve">report.go 与 main.go 生成的文本和 JSON 报告示意图；&lt;占位符&gt; 代表实际取值</text>
+<rect x="1064.88" y="30" width="179.115" height="24" rx="12" fill="#1c232c" stroke="none" stroke-width="1"/>
+<rect x="1065.38" y="30.5" width="178.115" height="23" rx="12" fill="none" stroke="#545d68" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1154.44" y="46" class="mono t-muted" font-size="10.5" font-weight="700" text-anchor="middle" xml:space="preserve" letter-spacing="0.6">布局示意图 · 非实际输出</text>
+<rect x="36" y="102" width="559" height="505" rx="12" fill="#000000" stroke="none" stroke-width="1" fill-opacity="0.35"/><rect x="36" y="100" width="559" height="505" rx="12" fill="#0b0f14" stroke="none" stroke-width="1"/><path d="M36,112 a12,12 0 0 1 12,-12 h535 a12,12 0 0 1 12,12 v22 h-559 z" fill="#151b23"/><path d="M36,134 h559" stroke="#3d444d"/><rect x="36.5" y="100.5" width="558" height="504" rx="12" fill="none" stroke="#545d68" stroke-width="1" stroke-dasharray="6 4"/><text x="339.5" y="121.5" class="mono t-muted" font-size="12" font-weight="500" text-anchor="middle" xml:space="preserve">文本 · 控制台 / vm-check-&lt;stamp&gt;.txt</text><circle cx="56" cy="117" r="5.5" fill="#ff5f57" fill-opacity="0.55"/><circle cx="76" cy="117" r="5.5" fill="#febc2e" fill-opacity="0.55"/><circle cx="96" cy="117" r="5.5" fill="#28c840" fill-opacity="0.55"/>
+<text x="56" y="156" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#39c5cf">========================================================================</tspan></text>
+<text x="56" y="175" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan font-weight="700" fill="#e6edf3">vm-check v1.2.0</tspan><tspan fill="#e6edf3"> — Windows 硬件信息与虚拟化特征体检工具</tspan></text>
+<text x="56" y="194" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#e6edf3">  时间: &lt;YYYY-MM-DD hh:mm:ss TZ&gt; | 架构: amd64 | 管理员权限: &lt;是/否&gt;</tspan></text>
+<text x="56" y="213" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#e6edf3">  系统: &lt;ProductName DisplayVersion (Build N.UBR)&gt;</tspan></text>
+<text x="56" y="232" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#39c5cf">========================================================================</tspan></text>
+<text x="56" y="251" class="mono" font-size="11.5" xml:space="preserve"></text>
+<text x="56" y="270" class="mono" font-size="11.5" xml:space="preserve"><tspan font-weight="700" fill="#39c5cf">[1] &lt;section title&gt;</tspan></text>
+<text x="56" y="289" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#7d8590">------------------------------------------------------------------------</tspan></text>
+<text x="56" y="308" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#3fb950">[通过]</tspan><tspan fill="#e6edf3"> &lt;check&gt;: &lt;value&gt;</tspan></text>
+<text x="56" y="327" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#d29922">[警告]</tspan><tspan fill="#e6edf3"> &lt;check&gt;: &lt;value&gt;</tspan></text>
+<text x="56" y="346" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#e6edf3">         </tspan><tspan fill="#7d8590">&lt;detail line&gt;</tspan></text>
+<text x="56" y="365" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#7d8590">[信息]</tspan><tspan fill="#e6edf3"> &lt;check&gt;: &lt;value&gt;</tspan></text>
+<text x="56" y="384" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#7d8590">  …</tspan></text>
+<text x="56" y="403" class="mono" font-size="11.5" xml:space="preserve"><tspan font-weight="700" fill="#39c5cf">[13] 整机硬件交叉自洽性体检（全局一致性）</tspan></text>
+<text x="56" y="422" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#7d8590">------------------------------------------------------------------------</tspan></text>
+<text x="56" y="441" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#ff7b72">[异常]</tspan><tspan fill="#e6edf3"> &lt;check&gt;: &lt;value&gt;</tspan></text>
+<text x="56" y="460" class="mono" font-size="11.5" xml:space="preserve"></text>
+<text x="56" y="479" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#39c5cf">========================================================================</tspan></text>
+<text x="56" y="498" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan font-weight="700" fill="#e6edf3">体检汇总</tspan><tspan fill="#e6edf3">   </tspan><tspan fill="#3fb950">通过: &lt;n&gt;</tspan><tspan fill="#e6edf3">   </tspan><tspan fill="#d29922">警告: &lt;n&gt;</tspan><tspan fill="#e6edf3">   </tspan><tspan fill="#ff7b72">异常: &lt;n&gt;</tspan><tspan fill="#e6edf3">   </tspan><tspan fill="#7d8590">信息: &lt;n&gt;</tspan></text>
+<text x="56" y="517" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#39c5cf">========================================================================</tspan></text>
+<text x="56" y="536" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#e6edf3">  发现以下需关注项（共 &lt;n&gt; 项）：</tspan></text>
+<text x="56" y="555" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#e6edf3">    </tspan><tspan fill="#d29922">[警告]</tspan><tspan fill="#e6edf3"> [&lt;category&gt;] &lt;check&gt;: &lt;value&gt;</tspan></text>
+<text x="56" y="574" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#e6edf3">           </tspan><tspan fill="#7d8590">-&gt; &lt;first detail line&gt;</tspan></text>
+<rect x="924" y="102" width="320" height="505" rx="12" fill="#000000" stroke="none" stroke-width="1" fill-opacity="0.35"/><rect x="924" y="100" width="320" height="505" rx="12" fill="#0b0f14" stroke="none" stroke-width="1"/><path d="M924,112 a12,12 0 0 1 12,-12 h296 a12,12 0 0 1 12,12 v22 h-320 z" fill="#151b23"/><path d="M924,134 h320" stroke="#3d444d"/><rect x="924.5" y="100.5" width="319" height="504" rx="12" fill="none" stroke="#545d68" stroke-width="1" stroke-dasharray="6 4"/><text x="1108" y="121.5" class="mono t-muted" font-size="12" font-weight="500" text-anchor="middle" xml:space="preserve">JSON · vm-check-&lt;stamp&gt;.json</text><circle cx="944" cy="117" r="5.5" fill="#ff5f57" fill-opacity="0.55"/><circle cx="964" cy="117" r="5.5" fill="#febc2e" fill-opacity="0.55"/><circle cx="984" cy="117" r="5.5" fill="#28c840" fill-opacity="0.55"/>
+<text x="940" y="156" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">{</tspan></text>
+<text x="940" y="173.6" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#58a6ff">&quot;tool&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#3fb950">&quot;vm-check&quot;</tspan><tspan fill="#e6edf3">,</tspan></text>
+<text x="940" y="191.2" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#58a6ff">&quot;version&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#3fb950">&quot;1.2.0&quot;</tspan><tspan fill="#e6edf3">,</tspan></text>
+<text x="940" y="208.8" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#58a6ff">&quot;timestamp&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#7d8590">&quot;&lt;timestamp&gt;&quot;</tspan><tspan fill="#e6edf3">,</tspan></text>
+<text x="940" y="226.4" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#58a6ff">&quot;host_os&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#7d8590">&quot;&lt;Windows build&gt;&quot;</tspan><tspan fill="#e6edf3">,</tspan></text>
+<text x="940" y="244" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#58a6ff">&quot;arch&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#3fb950">&quot;amd64&quot;</tspan><tspan fill="#e6edf3">,</tspan></text>
+<text x="940" y="261.6" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#58a6ff">&quot;elevated&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#7d8590">&lt;true|false&gt;</tspan><tspan fill="#e6edf3">,</tspan></text>
+<text x="940" y="279.2" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#58a6ff">&quot;sections&quot;</tspan><tspan fill="#e6edf3">: [ {</tspan></text>
+<text x="940" y="296.8" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">    </tspan><tspan fill="#58a6ff">&quot;title&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#7d8590">&quot;&lt;section title&gt;&quot;</tspan><tspan fill="#e6edf3">,</tspan></text>
+<text x="940" y="314.4" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">    </tspan><tspan fill="#58a6ff">&quot;findings&quot;</tspan><tspan fill="#e6edf3">: [ {</tspan></text>
+<text x="940" y="332" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">      </tspan><tspan fill="#58a6ff">&quot;category&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#7d8590">&quot;&lt;category&gt;&quot;</tspan><tspan fill="#e6edf3">,</tspan></text>
+<text x="940" y="349.6" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">      </tspan><tspan fill="#58a6ff">&quot;check&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#7d8590">&quot;&lt;check&gt;&quot;</tspan><tspan fill="#e6edf3">,</tspan></text>
+<text x="940" y="367.2" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">      </tspan><tspan fill="#58a6ff">&quot;status&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#3fb950">&quot;通过|警告|异常|信息&quot;</tspan><tspan fill="#e6edf3">,</tspan></text>
+<text x="940" y="384.8" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">      </tspan><tspan fill="#58a6ff">&quot;value&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#7d8590">&quot;&lt;value&gt;&quot;</tspan><tspan fill="#e6edf3">,</tspan></text>
+<text x="940" y="402.4" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">      </tspan><tspan fill="#58a6ff">&quot;detail&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#7d8590">&quot;&lt;detail&gt;&quot;</tspan></text>
+<text x="940" y="420" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">    } ]</tspan></text>
+<text x="940" y="437.6" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">  } ],</tspan></text>
+<text x="940" y="455.2" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#58a6ff">&quot;summary&quot;</tspan><tspan fill="#e6edf3">: {</tspan></text>
+<text x="940" y="472.8" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">    </tspan><tspan fill="#58a6ff">&quot;pass&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#7d8590">&lt;n&gt;</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#58a6ff">&quot;warn&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#7d8590">&lt;n&gt;</tspan><tspan fill="#e6edf3">,</tspan></text>
+<text x="940" y="490.4" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">    </tspan><tspan fill="#58a6ff">&quot;fail&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#7d8590">&lt;n&gt;</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#58a6ff">&quot;info&quot;</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#7d8590">&lt;n&gt;</tspan><tspan fill="#e6edf3">,</tspan></text>
+<text x="940" y="508" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">    </tspan><tspan fill="#58a6ff">&quot;flags&quot;</tspan><tspan fill="#e6edf3">: [ </tspan><tspan fill="#7d8590">&lt;WARN + FAIL findings&gt;</tspan><tspan fill="#e6edf3"> ]</tspan></text>
+<text x="940" y="525.6" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">  }</tspan></text>
+<text x="940" y="543.2" class="mono" font-size="11" xml:space="preserve"><tspan fill="#e6edf3">}</tspan></text>
+<text x="940" y="566.8" class="mono t-subtle" font-size="10.5" font-weight="500" text-anchor="start" xml:space="preserve">&quot;detail&quot; 与 &quot;flags&quot; 为空时省略</text>
+<path d="M611,146.8 h6 V236 h-6" fill="none" stroke="#4ade80" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M617,191.4 H633" stroke="#4ade80" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="635" cy="191.4" r="2.6" fill="#4ade80"/>
+<text x="641" y="171.4" class="sans t-text" font-size="13" font-weight="700" text-anchor="start" xml:space="preserve">报告头</text>
+<text x="641" y="188.4" class="sans t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">工具与版本、本地时间戳、架构、</text>
+<text x="641" y="204.4" class="sans t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">提权状态，以及 Windows 产品名</text>
+<text x="641" y="220.4" class="sans t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">与版本号。</text>
+<path d="M611,260.8 h6 V293 h-6" fill="none" stroke="#4ade80" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M617,276.9 H633" stroke="#4ade80" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="635" cy="276.9" r="2.6" fill="#4ade80"/>
+<text x="641" y="264.9" class="sans t-text" font-size="13" font-weight="700" text-anchor="start" xml:space="preserve">章节标题</text>
+<text x="641" y="281.9" class="sans t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">[1] … [13]，每个检查区域一章，</text>
+<text x="641" y="297.9" class="sans t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">按探测顺序排列。</text>
+<path d="M611,298.8 h6 V369 h-6" fill="none" stroke="#4ade80" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M617,333.9 H633" stroke="#4ade80" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="635" cy="333.9" r="2.6" fill="#4ade80"/>
+<text x="641" y="321.9" class="sans t-text" font-size="13" font-weight="700" text-anchor="start" xml:space="preserve">检查项</text>
+<text x="641" y="338.9" class="sans t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">[状态] 检查项: 取值。可选的详情行</text>
+<text x="641" y="354.9" class="sans t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">缩进并以暗色显示。</text>
+<path d="M611,393.8 h6 V445 h-6" fill="none" stroke="#4ade80" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M617,419.4 H633" stroke="#4ade80" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="635" cy="419.4" r="2.6" fill="#4ade80"/>
+<text x="641" y="407.4" class="sans t-text" font-size="13" font-weight="700" text-anchor="start" xml:space="preserve">第 13 章：一致性</text>
+<text x="641" y="424.4" class="sans t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">每条输入齐全的规则产生</text>
+<text x="641" y="440.4" class="sans t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">一条结果。</text>
+<path d="M611,488.8 h6 V502 h-6" fill="none" stroke="#4ade80" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M617,495.4 H633" stroke="#4ade80" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="635" cy="495.4" r="2.6" fill="#4ade80"/>
+<text x="641" y="491.4" class="sans t-text" font-size="13" font-weight="700" text-anchor="start" xml:space="preserve">汇总</text>
+<text x="641" y="508.4" class="sans t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">全部章节中各状态的数量。</text>
+<path d="M611,526.8 h6 V578 h-6" fill="none" stroke="#4ade80" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M617,552.4 H633" stroke="#4ade80" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="635" cy="552.4" r="2.6" fill="#4ade80"/>
+<text x="641" y="532.4" class="sans t-text" font-size="13" font-weight="700" text-anchor="start" xml:space="preserve">待关注项</text>
+<text x="641" y="549.4" class="sans t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">再次列出每个 WARN 与 FAIL，附分类</text>
+<text x="641" y="565.4" class="sans t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">和第一行详情；没有时只打印一行</text>
+<text x="641" y="581.4" class="sans t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">绿色提示。</text>
+<text x="36" y="651" class="sans t-subtle" font-size="10.5" font-weight="700" text-anchor="start" xml:space="preserve" letter-spacing="1.1">状态标签</text>
+<rect x="146" y="637" width="107.84" height="21" rx="10.5" fill="#3fb950" stroke="none" stroke-width="1" fill-opacity="0.16"/><rect x="146.5" y="637.5" width="106.84" height="20" rx="10.5" fill="none" stroke="#3fb950" stroke-width="1" stroke-opacity="0.6"/><text x="199.92" y="651.82" class="mono" font-size="12" font-weight="700" text-anchor="middle" fill="#3fb950">[通过]  PASS</text>
+<rect x="265.84" y="637" width="107.84" height="21" rx="10.5" fill="#d29922" stroke="none" stroke-width="1" fill-opacity="0.16"/><rect x="266.34" y="637.5" width="106.84" height="20" rx="10.5" fill="none" stroke="#d29922" stroke-width="1" stroke-opacity="0.6"/><text x="319.76" y="651.82" class="mono" font-size="12" font-weight="700" text-anchor="middle" fill="#d29922">[警告]  WARN</text>
+<rect x="385.68" y="637" width="107.84" height="21" rx="10.5" fill="#ff7b72" stroke="none" stroke-width="1" fill-opacity="0.16"/><rect x="386.18" y="637.5" width="106.84" height="20" rx="10.5" fill="none" stroke="#ff7b72" stroke-width="1" stroke-opacity="0.6"/><text x="439.6" y="651.82" class="mono" font-size="12" font-weight="700" text-anchor="middle" fill="#ff7b72">[异常]  FAIL</text>
+<rect x="505.52" y="637" width="107.84" height="21" rx="10.5" fill="#9198a1" stroke="none" stroke-width="1" fill-opacity="0.16"/><rect x="506.02" y="637.5" width="106.84" height="20" rx="10.5" fill="none" stroke="#9198a1" stroke-width="1" stroke-opacity="0.6"/><text x="559.44" y="651.82" class="mono" font-size="12" font-weight="700" text-anchor="middle" fill="#9198a1">[信息]  INFO</text>
+<text x="633.36" y="651" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">JSON 的 status 字段使用同样的四个中文字符串。</text>
+</svg>

@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 754" width="1280" height="754" role="img" aria-label="kiln-vm-check 的十三个检查区域">
+<title>kiln-vm-check 的十三个检查区域</title>
+<defs>
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", "Noto Sans Mono CJK SC", monospace; }
+    .t-text { fill: #1f2328; }
+    .t-muted { fill: #59636e; }
+    .t-subtle { fill: #818b98; }
+    
+  </style>
+<linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f8fa"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#d1d9e0"/></pattern>
+</defs>
+<rect x="0" y="0" width="1280" height="754" rx="16" fill="url(#bg-grad)" stroke="none" stroke-width="1"/>
+<rect x="0.5" y="0.5" width="1279" height="753" rx="16" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+<text x="36" y="48" class="sans t-text" font-size="20" font-weight="700" text-anchor="start" xml:space="preserve">十三个检查区域</text><text x="36" y="70" class="sans t-muted" font-size="12.5" font-weight="400" text-anchor="start" xml:space="preserve">每个区域对应报告中的一个编号章节：1–12 读取本机信息，13 比较它们读到的内容</text>
+<rect x="36" y="98" width="290" height="150" rx="12" fill="#1f2328" stroke="none" stroke-width="1" fill-opacity="0.06"/><rect x="36" y="96" width="290" height="150" rx="12" fill="#f6f8fa" stroke="none" stroke-width="1"/><rect x="36.5" y="96.5" width="289" height="149" rx="12" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="63" cy="124" r="13" fill="#15803d" fill-opacity="0.1" stroke="#15803d" stroke-opacity="0.7"/><text x="63" y="127.978" class="mono" fill="#15803d" font-size="11.05" font-weight="700" text-anchor="middle" xml:space="preserve">1</text>
+<text x="86" y="129" class="sans t-text" font-size="15" font-weight="700" text-anchor="start" xml:space="preserve">系统概览</text>
+<text x="52" y="158" class="mono" fill="#15803d" font-size="10.5" font-weight="600" text-anchor="start" xml:space="preserve">GlobalMemoryStatusEx · GetSystemMetrics</text>
+<circle cx="56" cy="180" r="2.2" fill="#818b98"/>
+<text x="66" y="184" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">物理内存；低于 3.5 GiB 为 WARN</text>
+<circle cx="56" cy="200" r="2.2" fill="#818b98"/>
+<text x="66" y="204" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">分辨率、显示器数、计算机名、开机时长</text>
+<circle cx="56" cy="220" r="2.2" fill="#818b98"/>
+<text x="66" y="224" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">音频端点（SWD 枚举器）</text>
+<rect x="342" y="98" width="290" height="150" rx="12" fill="#1f2328" stroke="none" stroke-width="1" fill-opacity="0.06"/><rect x="342" y="96" width="290" height="150" rx="12" fill="#f6f8fa" stroke="none" stroke-width="1"/><rect x="342.5" y="96.5" width="289" height="149" rx="12" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="369" cy="124" r="13" fill="#15803d" fill-opacity="0.1" stroke="#15803d" stroke-opacity="0.7"/><text x="369" y="127.978" class="mono" fill="#15803d" font-size="11.05" font-weight="700" text-anchor="middle" xml:space="preserve">2</text>
+<text x="392" y="129" class="sans t-text" font-size="15" font-weight="700" text-anchor="start" xml:space="preserve">CPU / CPUID</text>
+<text x="358" y="158" class="mono" fill="#15803d" font-size="11" font-weight="600" text-anchor="start" xml:space="preserve">CPUID · RDTSC (cpuid_amd64.s)</text>
+<circle cx="362" cy="180" r="2.2" fill="#818b98"/>
+<text x="372" y="184" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">厂商、型号字符串、逻辑线程数</text>
+<circle cx="362" cy="200" r="2.2" fill="#818b98"/>
+<text x="372" y="204" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">Leaf 1 ECX[31]、leaf 0x40000000</text>
+<circle cx="362" cy="220" r="2.2" fill="#818b98"/>
+<text x="372" y="224" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">不变 TSC、64 次 CPUID 计时</text>
+<rect x="648" y="98" width="290" height="150" rx="12" fill="#1f2328" stroke="none" stroke-width="1" fill-opacity="0.06"/><rect x="648" y="96" width="290" height="150" rx="12" fill="#f6f8fa" stroke="none" stroke-width="1"/><rect x="648.5" y="96.5" width="289" height="149" rx="12" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="675" cy="124" r="13" fill="#15803d" fill-opacity="0.1" stroke="#15803d" stroke-opacity="0.7"/><text x="675" y="127.978" class="mono" fill="#15803d" font-size="11.05" font-weight="700" text-anchor="middle" xml:space="preserve">3</text>
+<text x="698" y="129" class="sans t-text" font-size="15" font-weight="700" text-anchor="start" xml:space="preserve">SMBIOS</text>
+<text x="664" y="158" class="mono" fill="#15803d" font-size="11" font-weight="600" text-anchor="start" xml:space="preserve">GetSystemFirmwareTable &#x27;RSMB&#x27;</text>
+<circle cx="668" cy="180" r="2.2" fill="#818b98"/>
+<text x="678" y="184" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">解析 Type 0、1、2、3、4、11、17</text>
+<circle cx="668" cy="200" r="2.2" fill="#818b98"/>
+<text x="678" y="204" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">Type 0 VM 位、机箱类型、内存条</text>
+<circle cx="668" cy="220" r="2.2" fill="#818b98"/>
+<text x="678" y="224" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">全部字符串对照 31 个特征</text>
+<rect x="954" y="98" width="290" height="150" rx="12" fill="#1f2328" stroke="none" stroke-width="1" fill-opacity="0.06"/><rect x="954" y="96" width="290" height="150" rx="12" fill="#f6f8fa" stroke="none" stroke-width="1"/><rect x="954.5" y="96.5" width="289" height="149" rx="12" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="981" cy="124" r="13" fill="#15803d" fill-opacity="0.1" stroke="#15803d" stroke-opacity="0.7"/><text x="981" y="127.978" class="mono" fill="#15803d" font-size="11.05" font-weight="700" text-anchor="middle" xml:space="preserve">4</text>
+<text x="1004" y="129" class="sans t-text" font-size="15" font-weight="700" text-anchor="start" xml:space="preserve">ACPI 与 AML</text>
+<text x="970" y="158" class="mono" fill="#15803d" font-size="11" font-weight="600" text-anchor="start" xml:space="preserve">EnumSystemFirmwareTables &#x27;ACPI&#x27;</text>
+<circle cx="974" cy="180" r="2.2" fill="#818b98"/>
+<text x="984" y="184" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">全部表 + 注册表 DSDT/SSDT 副本</text>
+<circle cx="974" cy="200" r="2.2" fill="#818b98"/>
+<text x="984" y="204" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">OEM、表、创建者 ID；WAET</text>
+<circle cx="974" cy="220" r="2.2" fill="#818b98"/>
+<text x="984" y="224" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">AML 关键字；PNP0C0A、ACPI0003</text>
+<rect x="36" y="262" width="290" height="150" rx="12" fill="#1f2328" stroke="none" stroke-width="1" fill-opacity="0.06"/><rect x="36" y="260" width="290" height="150" rx="12" fill="#f6f8fa" stroke="none" stroke-width="1"/><rect x="36.5" y="260.5" width="289" height="149" rx="12" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="63" cy="288" r="13" fill="#15803d" fill-opacity="0.1" stroke="#15803d" stroke-opacity="0.7"/><text x="63" y="291.978" class="mono" fill="#15803d" font-size="11.05" font-weight="700" text-anchor="middle" xml:space="preserve">5</text>
+<text x="86" y="293" class="sans t-text" font-size="15" font-weight="700" text-anchor="start" xml:space="preserve">显卡</text>
+<text x="52" y="322" class="mono" fill="#15803d" font-size="11" font-weight="600" text-anchor="start" xml:space="preserve">SetupAPI PCI · class Display</text>
+<circle cx="56" cy="344" r="2.2" fill="#818b98"/>
+<text x="66" y="348" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">名称、VID:DID、SubVendor:SubDevice</text>
+<circle cx="56" cy="364" r="2.2" fill="#818b98"/>
+<text x="66" y="368" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">厂商与驱动服务</text>
+<circle cx="56" cy="384" r="2.2" fill="#818b98"/>
+<text x="66" y="388" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">虚拟厂商 ID、名称特征</text>
+<rect x="342" y="262" width="290" height="150" rx="12" fill="#1f2328" stroke="none" stroke-width="1" fill-opacity="0.06"/><rect x="342" y="260" width="290" height="150" rx="12" fill="#f6f8fa" stroke="none" stroke-width="1"/><rect x="342.5" y="260.5" width="289" height="149" rx="12" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="369" cy="288" r="13" fill="#15803d" fill-opacity="0.1" stroke="#15803d" stroke-opacity="0.7"/><text x="369" y="291.978" class="mono" fill="#15803d" font-size="11.05" font-weight="700" text-anchor="middle" xml:space="preserve">6</text>
+<text x="392" y="293" class="sans t-text" font-size="15" font-weight="700" text-anchor="start" xml:space="preserve">PCI / PCIe</text>
+<text x="358" y="322" class="mono" fill="#15803d" font-size="11" font-weight="600" text-anchor="start" xml:space="preserve">SetupAPI PCI · hardware IDs</text>
+<circle cx="362" cy="344" r="2.2" fill="#818b98"/>
+<text x="372" y="348" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">全部在位设备、关键控制器</text>
+<circle cx="362" cy="364" r="2.2" fill="#818b98"/>
+<text x="372" y="368" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">9 个虚拟 Vendor / SubVendor ID</text>
+<circle cx="362" cy="384" r="2.2" fill="#818b98"/>
+<text x="372" y="388" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">为规则 3 统计 SubVendor</text>
+<rect x="648" y="262" width="290" height="150" rx="12" fill="#1f2328" stroke="none" stroke-width="1" fill-opacity="0.06"/><rect x="648" y="260" width="290" height="150" rx="12" fill="#f6f8fa" stroke="none" stroke-width="1"/><rect x="648.5" y="260.5" width="289" height="149" rx="12" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="675" cy="288" r="13" fill="#15803d" fill-opacity="0.1" stroke="#15803d" stroke-opacity="0.7"/><text x="675" y="291.978" class="mono" fill="#15803d" font-size="11.05" font-weight="700" text-anchor="middle" xml:space="preserve">7</text>
+<text x="698" y="293" class="sans t-text" font-size="15" font-weight="700" text-anchor="start" xml:space="preserve">存储</text>
+<text x="664" y="322" class="mono" fill="#15803d" font-size="11" font-weight="600" text-anchor="start" xml:space="preserve">IOCTL_STORAGE_QUERY_PROPERTY</text>
+<circle cx="668" cy="344" r="2.2" fill="#818b98"/>
+<text x="678" y="348" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">PhysicalDrive0..15：总线与型号</text>
+<circle cx="668" cy="364" r="2.2" fill="#818b98"/>
+<text x="678" y="368" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">固件、序列号；无序列号为 WARN</text>
+<circle cx="668" cy="384" r="2.2" fill="#818b98"/>
+<text x="678" y="388" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">HARDWARE\DEVICEMAP\Scsi 条目</text>
+<rect x="954" y="262" width="290" height="150" rx="12" fill="#1f2328" stroke="none" stroke-width="1" fill-opacity="0.06"/><rect x="954" y="260" width="290" height="150" rx="12" fill="#f6f8fa" stroke="none" stroke-width="1"/><rect x="954.5" y="260.5" width="289" height="149" rx="12" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="981" cy="288" r="13" fill="#15803d" fill-opacity="0.1" stroke="#15803d" stroke-opacity="0.7"/><text x="981" y="291.978" class="mono" fill="#15803d" font-size="11.05" font-weight="700" text-anchor="middle" xml:space="preserve">8</text>
+<text x="1004" y="293" class="sans t-text" font-size="15" font-weight="700" text-anchor="start" xml:space="preserve">网卡与 MAC</text>
+<text x="970" y="322" class="mono" fill="#15803d" font-size="11" font-weight="600" text-anchor="start" xml:space="preserve">Go net.Interfaces</text>
+<circle cx="974" cy="344" r="2.2" fill="#818b98"/>
+<text x="984" y="348" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">带 MAC 的非回环网卡</text>
+<circle cx="974" cy="364" r="2.2" fill="#818b98"/>
+<text x="984" y="368" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">11 个虚拟 OUI 前缀</text>
+<circle cx="974" cy="384" r="2.2" fill="#818b98"/>
+<text x="984" y="388" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">本地管理位（0x02）</text>
+<rect x="36" y="426" width="290" height="150" rx="12" fill="#1f2328" stroke="none" stroke-width="1" fill-opacity="0.06"/><rect x="36" y="424" width="290" height="150" rx="12" fill="#f6f8fa" stroke="none" stroke-width="1"/><rect x="36.5" y="424.5" width="289" height="149" rx="12" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="63" cy="452" r="13" fill="#15803d" fill-opacity="0.1" stroke="#15803d" stroke-opacity="0.7"/><text x="63" y="455.978" class="mono" fill="#15803d" font-size="11.05" font-weight="700" text-anchor="middle" xml:space="preserve">9</text>
+<text x="86" y="457" class="sans t-text" font-size="15" font-weight="700" text-anchor="start" xml:space="preserve">USB</text>
+<text x="52" y="486" class="mono" fill="#15803d" font-size="11" font-weight="600" text-anchor="start" xml:space="preserve">SetupAPI USB · hardware IDs</text>
+<circle cx="56" cy="508" r="2.2" fill="#818b98"/>
+<text x="66" y="512" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">已接入设备及第一个硬件 ID</text>
+<circle cx="56" cy="528" r="2.2" fill="#818b98"/>
+<text x="66" y="532" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">VID_0627、VID_0409&amp;PID_55AA</text>
+<circle cx="56" cy="548" r="2.2" fill="#818b98"/>
+<text x="66" y="552" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">名称与厂商特征</text>
+<rect x="342" y="426" width="290" height="150" rx="12" fill="#1f2328" stroke="none" stroke-width="1" fill-opacity="0.06"/><rect x="342" y="424" width="290" height="150" rx="12" fill="#f6f8fa" stroke="none" stroke-width="1"/><rect x="342.5" y="424.5" width="289" height="149" rx="12" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="369" cy="452" r="13" fill="#15803d" fill-opacity="0.1" stroke="#15803d" stroke-opacity="0.7"/><text x="369" y="455.51" class="mono" fill="#15803d" font-size="9.75" font-weight="700" text-anchor="middle" xml:space="preserve">10</text>
+<text x="392" y="457" class="sans t-text" font-size="15" font-weight="700" text-anchor="start" xml:space="preserve">固件安全与电源</text>
+<text x="358" y="486" class="mono" fill="#15803d" font-size="11" font-weight="600" text-anchor="start" xml:space="preserve">GetFirmwareType · TBS · registry</text>
+<circle cx="362" cy="508" r="2.2" fill="#818b98"/>
+<text x="372" y="512" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">UEFI 或 Legacy、安全启动状态</text>
+<circle cx="362" cy="528" r="2.2" fill="#818b98"/>
+<text x="372" y="532" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">TPM 版本、TPM 厂商 ID</text>
+<circle cx="362" cy="548" r="2.2" fill="#818b98"/>
+<text x="372" y="552" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">VBS/HVCI、电池、ACPI PnP ID</text>
+<rect x="648" y="426" width="290" height="150" rx="12" fill="#1f2328" stroke="none" stroke-width="1" fill-opacity="0.06"/><rect x="648" y="424" width="290" height="150" rx="12" fill="#f6f8fa" stroke="none" stroke-width="1"/><rect x="648.5" y="424.5" width="289" height="149" rx="12" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="675" cy="452" r="13" fill="#15803d" fill-opacity="0.1" stroke="#15803d" stroke-opacity="0.7"/><text x="675" y="455.51" class="mono" fill="#15803d" font-size="9.75" font-weight="700" text-anchor="middle" xml:space="preserve">11</text>
+<text x="698" y="457" class="sans t-text" font-size="15" font-weight="700" text-anchor="start" xml:space="preserve">注册表硬件树</text>
+<text x="664" y="486" class="mono" fill="#15803d" font-size="11" font-weight="600" text-anchor="start" xml:space="preserve">HKLM\HARDWARE · HKLM\SYSTEM</text>
+<circle cx="668" cy="508" r="2.2" fill="#818b98"/>
+<text x="678" y="512" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">System\BIOS 与 System 根节点取值</text>
+<circle cx="668" cy="528" r="2.2" fill="#818b98"/>
+<text x="678" y="532" class="sans t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">CentralProcessor\0、SystemInformation</text>
+<circle cx="668" cy="548" r="2.2" fill="#818b98"/>
+<text x="678" y="552" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">HARDWARE\ACPI OEM / 表子键</text>
+<rect x="954" y="426" width="290" height="150" rx="12" fill="#1f2328" stroke="none" stroke-width="1" fill-opacity="0.06"/><rect x="954" y="424" width="290" height="150" rx="12" fill="#f6f8fa" stroke="none" stroke-width="1"/><rect x="954.5" y="424.5" width="289" height="149" rx="12" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+<circle cx="981" cy="452" r="13" fill="#15803d" fill-opacity="0.1" stroke="#15803d" stroke-opacity="0.7"/><text x="981" y="455.51" class="mono" fill="#15803d" font-size="9.75" font-weight="700" text-anchor="middle" xml:space="preserve">12</text>
+<text x="1004" y="457" class="sans t-text" font-size="15" font-weight="700" text-anchor="start" xml:space="preserve">虚拟化痕迹</text>
+<text x="970" y="486" class="mono" fill="#15803d" font-size="11" font-weight="600" text-anchor="start" xml:space="preserve">services · drivers · \\.\ · processes</text>
+<circle cx="974" cy="508" r="2.2" fill="#818b98"/>
+<text x="984" y="512" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">23 个服务键、17 个驱动文件</text>
+<circle cx="974" cy="528" r="2.2" fill="#818b98"/>
+<text x="984" y="532" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">6 个设备节点、5 个安装目录</text>
+<circle cx="974" cy="548" r="2.2" fill="#818b98"/>
+<text x="984" y="552" class="sans t-muted" font-size="12" font-weight="400" text-anchor="start" xml:space="preserve">10 个客户机工具进程名</text>
+<rect x="36" y="592" width="1208" height="130" rx="12" fill="#1f2328" stroke="none" stroke-width="1" fill-opacity="0.06"/><rect x="36" y="590" width="1208" height="130" rx="12" fill="#ffffff" stroke="none" stroke-width="1"/><rect x="36" y="590" width="1208" height="130" rx="12" fill="#15803d" stroke="none" stroke-width="1" fill-opacity="0.08"/><rect x="36.5" y="590.5" width="1207" height="129" rx="12" fill="none" stroke="#15803d" stroke-width="1.2" stroke-opacity="0.85"/>
+<path d="M50,590 h1180" stroke="#15803d" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="63" cy="620" r="13" fill="#15803d"/><text x="63" y="623.51" class="mono" fill="#ffffff" font-size="9.75" font-weight="700" text-anchor="middle" xml:space="preserve">13</text>
+<text x="86" y="625" class="sans t-text" font-size="15" font-weight="700" text-anchor="start" xml:space="preserve">跨源一致性</text>
+<text x="298" y="625" class="mono t-muted" font-size="11.5" font-weight="400" text-anchor="start" xml:space="preserve">CoherenceSnapshot → EvaluateCoherence · 每条输入齐全的规则产生一条结果</text>
+<rect x="52" y="646" width="203" height="24" rx="12" fill="#15803d" stroke="none" stroke-width="1" fill-opacity="0.1"/><rect x="52.5" y="646.5" width="202" height="23" rx="12" fill="none" stroke="#15803d" stroke-width="1" stroke-opacity="0.55"/><text x="153.5" y="662.2" class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#15803d">1  整机 / 主板 / 机箱品牌</text>
+<rect x="267" y="646" width="173.72" height="24" rx="12" fill="#15803d" stroke="none" stroke-width="1" fill-opacity="0.1"/><rect x="267.5" y="646.5" width="172.72" height="23" rx="12" fill="none" stroke="#15803d" stroke-width="1" stroke-opacity="0.55"/><text x="353.86" y="662.2" class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#15803d">2  品牌 ↔ ACPI OEM ID</text>
+<rect x="452.72" y="646" width="188.36" height="24" rx="12" fill="#15803d" stroke="none" stroke-width="1" fill-opacity="0.1"/><rect x="453.22" y="646.5" width="187.36" height="23" rx="12" fill="none" stroke="#15803d" stroke-width="1" stroke-opacity="0.55"/><text x="546.9" y="662.2" class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#15803d">3  品牌 ↔ PCI SubVendor</text>
+<rect x="653.08" y="646" width="151.76" height="24" rx="12" fill="#15803d" stroke="none" stroke-width="1" fill-opacity="0.1"/><rect x="653.58" y="646.5" width="150.76" height="23" rx="12" fill="none" stroke="#15803d" stroke-width="1" stroke-opacity="0.55"/><text x="728.96" y="662.2" class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#15803d">4  机箱类型 ↔ 部件</text>
+<rect x="816.84" y="646" width="195.68" height="24" rx="12" fill="#15803d" stroke="none" stroke-width="1" fill-opacity="0.1"/><rect x="817.34" y="646.5" width="194.68" height="23" rx="12" fill="none" stroke="#15803d" stroke-width="1" stroke-opacity="0.55"/><text x="914.68" y="662.2" class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#15803d">5  CPUID ↔ SMBIOS Type 4</text>
+<rect x="1024.52" y="646" width="181.04" height="24" rx="12" fill="#15803d" stroke="none" stroke-width="1" fill-opacity="0.1"/><rect x="1025.02" y="646.5" width="180.04" height="23" rx="12" fill="none" stroke="#15803d" stroke-width="1" stroke-opacity="0.55"/><text x="1115.04" y="662.2" class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#15803d">6  内存 ↔ Type 17 总量</text>
+<rect x="52" y="682" width="137.12" height="24" rx="12" fill="#15803d" stroke="none" stroke-width="1" fill-opacity="0.1"/><rect x="52.5" y="682.5" width="136.12" height="23" rx="12" fill="none" stroke="#15803d" stroke-width="1" stroke-opacity="0.55"/><text x="120.56" y="698.2" class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#15803d">7  BIOS 版本同步</text>
+<rect x="201.12" y="682" width="115.16" height="24" rx="12" fill="#15803d" stroke="none" stroke-width="1" fill-opacity="0.1"/><rect x="201.62" y="682.5" width="114.16" height="23" rx="12" fill="none" stroke="#15803d" stroke-width="1" stroke-opacity="0.55"/><text x="258.7" y="698.2" class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#15803d">8  显示适配器</text>
+<rect x="328.28" y="682" width="173.72" height="24" rx="12" fill="#15803d" stroke="none" stroke-width="1" fill-opacity="0.1"/><rect x="328.78" y="682.5" width="172.72" height="23" rx="12" fill="none" stroke="#15803d" stroke-width="1" stroke-opacity="0.55"/><text x="415.14" y="698.2" class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#15803d">9  安全启动 + TPM 2.0</text>
+</svg>
