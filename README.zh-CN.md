@@ -34,6 +34,9 @@
 它面向组装或验收 [Kiln](https://github.com/kiln-vm/kiln) Windows 虚拟机的用户：一份报告
 就能看出所配置的硬件身份在哪些地方一致、哪些地方不一致，不必再用十几个工具逐项手工核对。
 
+> [!TIP]
+> **推荐搭配：完整的 kiln-vm 组件。** 用 [Kiln](https://github.com/kiln-vm/kiln) 管理虚拟机，用 [kiln-qemu](https://github.com/kiln-vm/kiln-qemu) 作为 QEMU、[kiln-ovmf](https://github.com/kiln-vm/kiln-ovmf) 作为 UEFI 固件，加上 [kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile) 生成一致的 OEM 硬件身份，最后在 Windows 里用 [kiln-vm-check](https://github.com/kiln-vm/kiln-vm-check) 核对。各组件也能单独搭配原版 QEMU 和 OVMF 使用，但只有整套配合，同一份身份才能贯穿 SMBIOS、ACPI、PCI 和固件：kiln-qemu 的 0002–0004 补丁提供 kiln-hardware-profile 写入的 QEMU 参数，kiln-ovmf 把身份写进固件自己生成的表。
+
 ## 概览
 
 `vm-check.exe` 是一个控制台程序，无需安装，也没有配置文件。运行后阅读彩色报告，
@@ -403,13 +406,13 @@ kiln-vm-check 位于流程的最后一环：它在 Windows 客户机内部运行
 kiln-ovmf 和 kiln-qemu 共同生成的硬件身份从内部看是否一致。它同样适用于任何其他 Windows x64
 机器，无论物理机还是虚拟机。
 
-| 仓库 | 角色 | 最新版本 | 语言 | 可见性 |
-| :--- | :--- | :--- | :--- | :--- |
-| [kiln](https://github.com/kiln-vm/kiln) | 编排器：`kilnd` 守护进程 + `kiln` CLI | v0.9.3 | Rust | 公开 |
-| [kiln-qemu](https://github.com/kiln-vm/kiln-qemu) | QEMU 11.1.4 + 5 个可选子系统补丁 | v1.1.1 | C | 私有 |
-| [kiln-ovmf](https://github.com/kiln-vm/kiln-ovmf) | 动态 OEM UEFI 固件（edk2-stable202611） | v1.1.1 | EDK II / Python | 公开 |
-| [kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile) | Plan v2 插件：一致的 OEM 硬件身份 | v1.2.1 | Python | 公开 |
-| [kiln-vm-check](https://github.com/kiln-vm/kiln-vm-check) | Windows 客户机身份与一致性检查工具 | v1.2.0 | Go | 公开 |
+| 仓库 | 角色 | 最新版本 | 语言 |
+| :--- | :--- | :--- | :--- |
+| [kiln](https://github.com/kiln-vm/kiln) | 编排器：`kilnd` 守护进程 + `kiln` CLI | v0.9.3 | Rust |
+| [kiln-qemu](https://github.com/kiln-vm/kiln-qemu) | QEMU 11.1.4 + 5 个子系统补丁 | v1.1.1 | C |
+| [kiln-ovmf](https://github.com/kiln-vm/kiln-ovmf) | 动态 OEM UEFI 固件（edk2-stable202611） | v1.1.1 | EDK II / Python |
+| [kiln-hardware-profile](https://github.com/kiln-vm/kiln-hardware-profile) | Plan v2 插件：一致的 OEM 硬件身份 | v1.2.1 | Python |
+| [kiln-vm-check](https://github.com/kiln-vm/kiln-vm-check) | Windows 客户机身份与一致性检查工具 | v1.2.0 | Go |
 
 ## 开发
 
